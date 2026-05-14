@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overthinking Rehearsal Script</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --gharieb-bg: rgba(14, 165, 233, 0.1);
+            --gharieb-border: #0ea5e9;
+            --gharieb-text: #38bdf8;
+            --aya-bg: rgba(168, 85, 247, 0.1);
+            --aya-border: #a855f7;
+            --aya-text: #c084fc;
+            --slide-bg: #1e293b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #334155;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(to right, #38bdf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tips {
+            background: #1e293b;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border-left: 4px solid #f59e0b;
+            font-size: 0.95rem;
+            color: #cbd5e1;
+        }
+
+        .slide-section {
+            margin-bottom: 3rem;
+        }
+
+        .slide-header {
+            background: var(--slide-bg);
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #e2e8f0;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .dialogue-block {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+            border-radius: 12px;
+            border-left: 4px solid;
+            position: relative;
+        }
+
+        .gharieb {
+            background: var(--gharieb-bg);
+            border-color: var(--gharieb-border);
+            margin-right: 10%;
+        }
+
+        .aya {
+            background: var(--aya-bg);
+            border-color: var(--aya-border);
+            margin-left: 10%;
+            text-align: right;
+            border-left: none;
+            border-right: 4px solid var(--aya-border);
+        }
+
+        .speaker-name {
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.3rem;
+        }
+
+        .gharieb .speaker-name {
+            color: var(--gharieb-text);
+        }
+
+        .aya .speaker-name {
+            color: var(--aya-text);
+        }
+
+        .speech-text {
+            font-size: 1.25rem;
+            font-weight: 400;
+        }
+
+        .speech-text strong {
+            font-weight: 700;
+            color: #ffffff;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .action {
+            font-size: 0.9rem;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+            display: inline-block;
+            background: rgba(0,0,0,0.2);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 1rem; }
+            .gharieb { margin-right: 0; }
+            .aya { margin-left: 0; text-align: left; border-right: none; border-left: 4px solid var(--aya-border); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🎤 OVERTHINKING: The Live Talk</h1>
+        <p style="color: var(--text-muted)">Interactive Rehearsal Script for Gharieb & Aya</p>
+    </header>
+
+    <div class="tips">
+        <strong>💡 Pro Tips for Rehearsal:</strong><br>
+        • Read the words with an <strong>underline</strong> with extra emphasis.<br>
+        • Follow the <em>[Stage Actions]</em> to build stage presence.<br>
+        • Keep the energy conversational!
+    </div>
+
+    <!-- SLIDE 1 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 1: Title (Overthinking: Understanding the Mind Trap)</div>
+        
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Welcome, everyone. Thank you for joining us today. My name is <strong>Gharieb</strong>, and this is my partner, <strong>Aya</strong>."</div>
+            <div class="action">[Smile and look directly at the audience]</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"Hello everyone! Today, we are talking about a habit that almost all of us share... yet very few of us know how to control."</div>
+            <div class="action">[Pause for 2 seconds]</div>
+            <div class="speech-text" style="margin-top: 10px;">"It’s the thing that keeps us awake at night and drains our energy during the day: <strong>Overthinking</strong>."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Exactly. We designed this talk to help you understand what overthinking really is... why our brains do it... and most importantly, how we can <strong>break free</strong> from the loop. Let's dive in."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 2: What is Overthinking?</div>
+        
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"So, what exactly <em>is</em> overthinking?"</div>
+            <div class="action">[Point to screen]</div>
+            <div class="speech-text" style="margin-top: 10px;">"By definition, it is the habit of excessive, repetitive thinking about problems, decisions, or past and future events. It’s when our minds go far beyond what is actually useful."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"And the tricky part is... overthinking wears a disguise. It <strong>feels</strong> like problem-solving. When we pace around our room analyzing a conversation we had yesterday... we <strong>think</strong> we are being productive."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"But the reality is the exact opposite. It actually <strong>increases stress</strong>. Instead of reaching a solution, overthinking just creates more anxiety, confusion, and doubt. As the famous quote says: <em>'The mind is a wonderful servant, but a terrible master.'</em>"</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 3: Normal Thinking vs Overthinking</div>
+        
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"To make this clearer, we need to spot the difference between normal thinking and overthinking. Take a look at the screen."</div>
+            <div class="action">[Gesture to the presentation]</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"<strong>Normal thinking</strong> moves forward. It helps decision-making, it has a clear goal, and most importantly... it leads to <strong>action</strong>. You think about a problem, you find an answer, and you execute it."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"<strong>Overthinking</strong>, on the other hand, moves in circles. It repeats the exact same thoughts. Instead of leading to action, it creates doubt and fear, and it delays our decisions."</div>
+            <div class="action">[Pause for emphasis]</div>
+            <div class="speech-text" style="margin-top: 10px;">"If your thinking isn't leading to an action... it's probably overthinking."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 4: Common Signs of Overthinking</div>
+        
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Let's see if any of these sound familiar. Here are the most common signs."</div>
+            <div class="action">[Count them off on your fingers]</div>
+            <div class="speech-text" style="margin-top: 10px;">"Do you find yourself replaying past conversations? Or constantly worrying about future scenarios?"</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"How about having a really hard time making simple decisions? Or asking <strong>'What if?'</strong> over and over again? 'What if I fail?', 'What if they don't like me?'"</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"And finally... trouble sleeping, or feeling mentally exhausted even when you haven't done any physical work. If you are nodding your head right now... don't worry. You are not alone. This is incredibly common."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 5 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 5: Why Do We Overthink?</div>
+        
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"So why do we do it? If it makes us miserable, why does our brain force us to overthink? Well, understanding the cause removes the shame. We usually overthink because of a <strong>fear of failure</strong>—we want to avoid risks."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"It's also driven by <strong>perfectionism</strong>. We want everything to be exactly right. Sometimes, it's about a <strong>lack of control</strong>. When the world feels uncertain, our mind obsessively searches for answers to regain control."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"Add past negative experiences, general anxiety, or low self-confidence, and you have the perfect recipe for an overthinking mind. It's actually just your brain trying to protect you... but doing it in the wrong way."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 6 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 6: The Overthinking Cycle</div>
+        
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"This brings us to 'The Loop'. Overthinking is a cycle, and it always starts with a simple trigger."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"That trigger creates a <strong>thought</strong>. That thought turns into <strong>worry</strong>. The worry forces you into <strong>more analysis</strong>."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Which directly leads to <strong>stress</strong>. Because you are stressed, you avoid making a decision, which creates more anxiety, and throws you right back into more overthinking. It's an endless circle... until you actively decide to step out of it."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 7 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 7: Effects of Overthinking</div>
+        
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"And staying in that circle comes with a heavy cost. The effects of overthinking fall into three categories: Mental, Physical, and Behavioral."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"<strong>Mentally</strong>, it drains your battery, causing anxiety and a complete loss of focus. <strong>Physically</strong>, all those stress hormones lead to real symptoms: tension headaches, severe fatigue, and sleep problems."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"<strong>Behaviorally</strong>, it paralyzes us. We procrastinate, we avoid decisions, and our overall productivity drops to zero. We are so busy thinking... that we stop doing."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 8 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 8: Example Scenario</div>
+        
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Let's look at a relatable example. Imagine you send a message to someone, and they reply late."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"A normal thinker says: <em>'Oh, they must be busy.'</em> But an overthinker's mind spirals:"</div>
+            <div class="action">[Speak slightly faster to mimic racing thoughts]</div>
+            <div class="speech-text" style="margin-top: 10px;">"'Are they angry at me? Did I say something wrong? Do they not like me anymore? Maybe I should apologize. What if I just made it worse?!'"</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"The reality? They were just in a meeting. But by the time they reply, you have already lost an hour of your life to pure stress. The external event was tiny, but the internal reaction was enormous."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 9 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 9: How to Stop Overthinking</div>
+        
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"So, how do we stop? We have some practical strategies for you today. First: <strong>Write your thoughts down.</strong> Journaling transfers the mental clutter from your brain onto paper."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Second, <strong>set a time limit</strong> for your thinking. Third, <strong>focus purely on facts</strong>, not assumptions. Separate what you <em>know</em> from what you are <em>guessing</em>."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"Fourth, <strong>take small actions.</strong> Action is the enemy of overthinking. Fifth, practice <strong>breathing exercises</strong> to calm your nervous system. And finally, <strong>talk to someone you trust.</strong> Hearing your thoughts out loud often shows you how unrealistic they are."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 10 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 10: The 5-Minute Rule</div>
+        
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"One of our absolute favorite tools is the <strong>5-Minute Rule</strong>."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"Here is how it works: If a thought keeps repeating in your head, give yourself exactly 5 minutes to think about it fully. Put a timer on your phone."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"When the 5 minutes are up, you must do one of two things:"</div>
+            <div class="action">[Use your hands to show two options]</div>
+            <div class="speech-text" style="margin-top: 10px;">"You either decide on <strong>one small action</strong> you can take right now... or you make a conscious decision to <strong>let the thought go</strong>. You don't get to keep analyzing it."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 11 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 11: Replace "What If?" with "What Can I Do?"</div>
+        
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"Another powerful technique is changing your vocabulary. Overthinkers love the phrase <em>'What if?'</em>."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Instead of asking, <em>'What if I fail?'</em>, shift your brain to ask, <strong>'What can I do to prepare better?'</strong>"</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"Instead of <em>'What if they judge me?'</em>, ask yourself, <strong>'What can I learn from this experience?'</strong> You are shifting your brain from fear and paralysis... into agency and action."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 12 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 12: Healthy Mindset</div>
+        
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"As we wrap up, we want to leave you with some core principles for a healthy mindset. Remember: <strong>Not every thought you have is true.</strong>"</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"You do not need to control everything. Progress is always better than perfection. Action creates clarity. And most importantly... <strong>rest is productive too.</strong>"</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"If you can internalize just one of these principles today, you will start to see a massive shift in how your mind operates."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 13 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 13: Key Takeaways</div>
+        
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"To summarize our session today: Overthinking is a mental loop, not real problem-solving. It increases stress and delays action."</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Awareness is always the first step. Small, concrete actions will interrupt the loop. And ultimately... a calm mind consistently makes much better decisions."</div>
+        </div>
+    </div>
+
+    <!-- SLIDE 14 -->
+    <div class="slide-section">
+        <div class="slide-header">🎬 Slide 14: Closing Slide</div>
+        
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"Thank you so much for your time and attention today."</div>
+        </div>
+
+        <div class="dialogue-block aya">
+            <div class="speaker-name">Aya</div>
+            <div class="speech-text">"Our final message to you is simple: Think clearly. Act simply. And please... <strong>be kind to your mind.</strong>"</div>
+        </div>
+
+        <div class="dialogue-block gharieb">
+            <div class="speaker-name">Gharieb</div>
+            <div class="speech-text">"We'd now love to open the floor to any questions or discussion. Thank you!"</div>
+            <div class="action">[Smile and open hands to the audience]</div>
+        </div>
+    </div>
+
+</body>
+</html>
